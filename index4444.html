@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מזג — התחזית שלך, מכל העולמות</title>
+  <meta name="description" content="מזג — תחזית יומית ויזואלית שמאחדת אסטרולוגיה, נומרולוגיה, טארוט, אי צ'ינג ואינטואיציה לתמונה אחת וטקסט אחד." />
+  <link rel="icon" href="assets/icons/app-icon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;600&family=Assistant:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="screen">
+    <header class="app-header">
+      <button type="button" class="icon-button" id="menu-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-drawer" aria-label="פתח תפריט">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+      </button>
+      <img class="app-header__logo" src="assets/images/logo-horizontal.png" alt="מזג" />
+    </header>
+
+    <main class="content">
+      <div class="brand-block">
+        <img class="brand-block__logo" src="assets/images/logo-vertical.png" alt="מזג — התחזית שלך, מכל העולמות" />
+        <p class="body-copy">
+          אנו מאחדים כמה שיטות עתיקות לתמונה אחת וטקסט אחד. הבנה מעמיקה. השראה יומיומית.
+        </p>
+      </div>
+
+      <div class="dots" role="tablist" aria-label="שלבי ההיכרות">
+        <button type="button" class="dots__item" role="tab" aria-current="true" aria-label="שלב 1"></button>
+        <button type="button" class="dots__item" role="tab" aria-label="שלב 2"></button>
+        <button type="button" class="dots__item" role="tab" aria-label="שלב 3"></button>
+      </div>
+
+      <a class="button-primary" href="daily-forecast.html">המשך</a>
+      <a class="text-link-plain" href="daily-forecast.html">דילוג</a>
+
+      <div class="feature-cards">
+        <div class="card">
+          <h2 class="card__title">כמה שיטות</h2>
+          <p class="card__body">אסטרולוגיה, טארוט, אי צ׳ינג, נומרולוגיה ועוד</p>
+        </div>
+        <div class="card">
+          <h2 class="card__title">תובנה אחת</h2>
+          <p class="card__body">תחזית משוקללת אישית וברורה ליום שלפניך</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="nav-drawer" id="nav-drawer">
+    <nav class="nav-drawer__panel" aria-label="ניווט ראשי">
+      <button type="button" class="icon-button nav-drawer__close" id="menu-close" aria-label="סגור תפריט">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <h2 class="nav-drawer__title">מזג</h2>
+      <ul class="nav-drawer__list">
+        <li><a href="index.html" aria-current="page">אונבורדינג</a></li>
+        <li><a href="daily-forecast.html">התחזית היומית</a></li>
+        <li><a href="behind-the-scenes.html">מאחורי הקלעים</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

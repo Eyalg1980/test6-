@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מאחורי הקלעים — מזג</title>
+  <meta name="description" content="כך אנו מאחדים את התחזית שלך: כרטיסיית השיטה ומצב עריכה למשקלי כל שיטה." />
+  <link rel="icon" href="assets/icons/app-icon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;600&family=Assistant:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="screen">
+    <header class="app-header">
+      <button type="button" class="icon-button" id="menu-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="nav-drawer" aria-label="פתח תפריט">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+      </button>
+      <img class="app-header__logo" src="assets/images/logo-horizontal.png" alt="מזג" />
+    </header>
+
+    <main class="content">
+      <div class="title-row">
+        <a class="icon-button" href="daily-forecast.html" aria-label="חזרה לתחזית היומית">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+        <h1 class="screen-title">מאחורי הקלעים</h1>
+        <button type="button" class="icon-button" id="info-button" aria-label="מידע נוסף">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        </button>
+      </div>
+
+      <div class="subtitle">
+        <p class="subtitle__lead">כך אנו מאחדים את התחזית שלך</p>
+        <p class="subtitle__note">(המתודולוגיה משפיעה על התחזית הבאה)</p>
+      </div>
+
+      <ul class="method-list">
+        <li class="method-row">
+          <img class="method-row__icon" src="assets/icons/method-astrology.png" alt="" />
+          <div class="method-row__body">
+            <div class="method-row__header">
+              <span class="method-row__name">אסטרולוגיה</span>
+              <span class="method-row__pct">25%</span>
+            </div>
+            <div class="method-row__track"><div class="method-row__fill" style="width: 25%;"></div></div>
+          </div>
+          <span class="method-row__lock" aria-label="נעול">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+        </li>
+        <li class="method-row">
+          <img class="method-row__icon" src="assets/icons/method-numerology.png" alt="" />
+          <div class="method-row__body">
+            <div class="method-row__header">
+              <span class="method-row__name">נומרולוגיה</span>
+              <span class="method-row__pct">20%</span>
+            </div>
+            <div class="method-row__track"><div class="method-row__fill" style="width: 20%;"></div></div>
+          </div>
+          <span class="method-row__lock" aria-label="נעול">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+        </li>
+        <li class="method-row">
+          <img class="method-row__icon" src="assets/icons/method-tarot.png" alt="" />
+          <div class="method-row__body">
+            <div class="method-row__header">
+              <span class="method-row__name">טארוט</span>
+              <span class="method-row__pct">20%</span>
+            </div>
+            <div class="method-row__track"><div class="method-row__fill" style="width: 20%;"></div></div>
+          </div>
+          <span class="method-row__lock" aria-label="נעול">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+        </li>
+        <li class="method-row">
+          <img class="method-row__icon" src="assets/icons/method-iching.png" alt="" />
+          <div class="method-row__body">
+            <div class="method-row__header">
+              <span class="method-row__name">אי צ׳ינג</span>
+              <span class="method-row__pct">15%</span>
+            </div>
+            <div class="method-row__track"><div class="method-row__fill" style="width: 15%;"></div></div>
+          </div>
+          <span class="method-row__lock" aria-label="נעול">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+        </li>
+        <li class="method-row">
+          <span class="method-row__icon method-row__icon--placeholder" aria-hidden="true"></span>
+          <div class="method-row__body">
+            <div class="method-row__header">
+              <span class="method-row__name">רונות</span>
+              <span class="method-row__pct">10%</span>
+            </div>
+            <div class="method-row__track"><div class="method-row__fill" style="width: 10%;"></div></div>
+          </div>
+          <span class="method-row__lock" aria-label="נעול">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+        </li>
+        <li class="method-row">
+          <img class="method-row__icon" src="assets/icons/method-intuition.png" alt="" />
+          <div class="method-row__body">
+            <div class="method-row__header">
+              <span class="method-row__name">אינטואיציה</span>
+              <span class="method-row__pct">10%</span>
+            </div>
+            <div class="method-row__track"><div class="method-row__fill" style="width: 10%;"></div></div>
+          </div>
+          <span class="method-row__lock" aria-label="נעול">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+        </li>
+      </ul>
+
+      <button type="button" class="button-primary" id="edit-toggle" aria-pressed="false">עריכה</button>
+
+      <div class="edit-mode-card">
+        <p class="edit-mode-card__title">מצב עריכה (EDIT)</p>
+        <div class="controls">
+          <button type="button" class="pill pill--cancel" id="cancel-button">בטל</button>
+          <span class="pill" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg>
+          </span>
+          <span class="pill" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+          </span>
+          <button type="button" class="pill pill--save" id="save-changes-button">שמור</button>
+        </div>
+        <p class="edit-mode-card__note">השינויים יחולו על התחזית הבאה</p>
+      </div>
+    </main>
+  </div>
+
+  <div class="nav-drawer" id="nav-drawer">
+    <nav class="nav-drawer__panel" aria-label="ניווט ראשי">
+      <button type="button" class="icon-button nav-drawer__close" id="menu-close" aria-label="סגור תפריט">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <h2 class="nav-drawer__title">מזג</h2>
+      <ul class="nav-drawer__list">
+        <li><a href="index.html">אונבורדינג</a></li>
+        <li><a href="daily-forecast.html">התחזית היומית</a></li>
+        <li><a href="behind-the-scenes.html" aria-current="page">מאחורי הקלעים</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
